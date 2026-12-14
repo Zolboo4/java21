@@ -9,7 +9,7 @@ public class Stream1 {
 
         // Stream<String> stream = Stream.of("Hello", "World", "Java", "Stream");
         // stream.forEach(System.out::println);
-
+        System.out.println("push git");
         Stream<String> st = Stream.of("w", "o", "r", "l", "d");
         int length = st.reduce(0, (i, s) -> i + s.length(), Integer::sum);
         System.out.println("Total length: " + length);
